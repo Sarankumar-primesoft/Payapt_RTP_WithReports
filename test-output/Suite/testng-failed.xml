@@ -13,6 +13,13 @@
           <include name="TCHBatchExecutionSummaryResults"/>
         </methods>
       </class> <!-- IndividualFlows.TCH_ExecutionsSummary -->
+      <class name="IndividualFlows.Reports_AdministrationRequestTCH">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="AdministrationRequest_TCH"/>
+        </methods>
+      </class> <!-- IndividualFlows.Reports_AdministrationRequestTCH -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

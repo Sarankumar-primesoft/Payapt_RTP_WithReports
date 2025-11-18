@@ -2,38 +2,38 @@
 <testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-17T13:43:34 IST" name="Suite" finished-at="2025-11-17T13:45:35 IST" duration-ms="120714">
+  <suite started-at="2025-11-18T13:07:10 IST" name="Suite" finished-at="2025-11-18T13:09:10 IST" duration-ms="119931">
     <groups>
     </groups>
-    <test started-at="2025-11-17T13:43:34 IST" name="Test" finished-at="2025-11-17T13:45:35 IST" duration-ms="120714">
+    <test started-at="2025-11-18T13:07:10 IST" name="Test" finished-at="2025-11-18T13:09:10 IST" duration-ms="119931">
       <class name="IndividualFlows.Reports_AdministrationRequestTCH">
-        <test-method signature="AdministrationRequest_TCH()[pri:0, instance:IndividualFlows.Reports_AdministrationRequestTCH@71687585]" started-at="2025-11-17T13:43:37 IST" name="AdministrationRequest_TCH" finished-at="2025-11-17T13:44:27 IST" duration-ms="49978" status="PASS">
+        <test-method signature="AdministrationRequest_TCH()[pri:0, instance:IndividualFlows.Reports_AdministrationRequestTCH@71687585]" started-at="2025-11-18T13:07:13 IST" name="AdministrationRequest_TCH" finished-at="2025-11-18T13:08:02 IST" duration-ms="48889" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- AdministrationRequest_TCH -->
       </class> <!-- IndividualFlows.Reports_AdministrationRequestTCH -->
       <class name="IndividualFlows.TCH_ExecutionsSummary">
-        <test-method signature="TCHBatchExecutionSummaryResults()[pri:0, instance:IndividualFlows.TCH_ExecutionsSummary@1807f5a7]" started-at="2025-11-17T13:44:27 IST" name="TCHBatchExecutionSummaryResults" finished-at="2025-11-17T13:45:35 IST" duration-ms="67643" status="PASS">
+        <test-method signature="TCHBatchExecutionSummaryResults()[pri:0, instance:IndividualFlows.TCH_ExecutionsSummary@1807f5a7]" started-at="2025-11-18T13:08:02 IST" name="TCHBatchExecutionSummaryResults" finished-at="2025-11-18T13:09:10 IST" duration-ms="67798" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TCHBatchExecutionSummaryResults -->
       </class> <!-- IndividualFlows.TCH_ExecutionsSummary -->
       <class name="IndividualFlows.TCHBatchTest">
-        <test-method signature="Batchcreation()[pri:0, instance:IndividualFlows.TCHBatchTest@5276d6ee]" started-at="2025-11-17T13:43:35 IST" name="Batchcreation" finished-at="2025-11-17T13:43:37 IST" duration-ms="2772" status="PASS">
+        <test-method signature="Batchcreation()[pri:0, instance:IndividualFlows.TCHBatchTest@5276d6ee]" started-at="2025-11-18T13:07:10 IST" name="Batchcreation" finished-at="2025-11-18T13:07:13 IST" duration-ms="2895" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Batchcreation -->
       </class> <!-- IndividualFlows.TCHBatchTest -->
       <class name="com.test.LoginTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.test.LoginTest@7eecb5b8]" started-at="2025-11-17T13:43:28 IST" name="setup" finished-at="2025-11-17T13:43:34 IST" duration-ms="6217" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.test.LoginTest@7eecb5b8]" started-at="2025-11-18T13:07:03 IST" name="setup" finished-at="2025-11-18T13:07:10 IST" duration-ms="7129" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="Login()[pri:0, instance:com.test.LoginTest@7eecb5b8]" started-at="2025-11-17T13:43:34 IST" name="Login" finished-at="2025-11-17T13:43:35 IST" duration-ms="288" status="PASS">
+        <test-method signature="Login()[pri:0, instance:com.test.LoginTest@7eecb5b8]" started-at="2025-11-18T13:07:10 IST" name="Login" finished-at="2025-11-18T13:07:10 IST" duration-ms="318" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.LoginTest@7eecb5b8]" started-at="2025-11-17T13:45:35 IST" name="tearDown" finished-at="2025-11-17T13:45:37 IST" duration-ms="2227" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.LoginTest@7eecb5b8]" started-at="2025-11-18T13:09:10 IST" name="tearDown" finished-at="2025-11-18T13:09:12 IST" duration-ms="2310" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
